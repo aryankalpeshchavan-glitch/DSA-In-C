@@ -33,7 +33,8 @@ Each file includes the problem, an example, and time/space complexity.
 | 7 | Bubble sort | Adjacent swaps with early exit | O(n²) worst, O(1) |
 | 8 | Selection sort | Select the minimum for each position | O(n²), O(1) |
 | 9 | Insertion sort | Insert each value into the sorted prefix | O(n²) worst, O(1) |
-| 10 | Maximum subarray sum | Kadane's algorithm | O(n), O(1) |\n| 11 | Merge sort | Divide, recursively sort halves, then merge | O(n log n), O(n) |
+| 10 | Maximum subarray sum | Kadane's algorithm | O(n), O(1) |
+| 11 | Merge sort | Divide, recursively sort halves, then merge | O(n log n), O(n) |
 
 Compile any example from the repository root, replacing the filename and output
 name as needed:
