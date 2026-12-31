@@ -19,7 +19,7 @@ PATH, install a toolchain such as MinGW-w64 and reopen the terminal.
 
 ## Interview practice: arrays and sorting
 
-The `DSA-In-C/Interview_Questions/` folder contains ten standalone C solutions.
+The `DSA-In-C/Interview_Questions/` folder contains eleven standalone C solutions.
 Each file includes the problem, an example, and time/space complexity.
 
 | # | Problem | Key idea | Complexity |
