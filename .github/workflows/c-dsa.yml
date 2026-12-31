@@ -1,0 +1,31 @@
+name: C data structure examples
+
+on:
+  push:
+    paths:
+      - "DSA-In-C/Data_Structures/**"
+      - ".github/workflows/c-dsa.yml"
+  pull_request:
+    paths:
+      - "DSA-In-C/Data_Structures/**"
+      - ".github/workflows/c-dsa.yml"
+
+jobs:
+  compile-and-run:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        source:
+          - DSA-In-C/Data_Structures/01_stack_array.c
+          - DSA-In-C/Data_Structures/02_circular_queue.c
+          - DSA-In-C/Data_Structures/03_singly_linked_list.c
+          - DSA-In-C/Data_Structures/04_doubly_linked_list.c
+          - DSA-In-C/Data_Structures/05_graph_bfs_dfs.c
+          - DSA-In-C/Data_Structures/06_hash_table_linear_probing.c
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile with strict C11 warnings
+        run: gcc -std=c11 -Wall -Wextra -Wpedantic -Werror -O2 "${{ matrix.source }}" -o example
+      - name: Run assertion-based example checks
+        run: ./example
