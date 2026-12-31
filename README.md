@@ -98,3 +98,29 @@ unsorted array. Compare the reported comparison counts.
 - Explain each algorithm's preconditions and time/space complexity in comments
   or the accompanying lesson notes.
 - Do not commit generated executables unless a specific lesson requires them.
+
+## Data structures: six focused C implementations
+
+The `DSA-In-C/Data_Structures/` folder contains standalone examples with
+operation-specific comments, complexity notes, and assertion-based sample
+checks:
+
+| File | Topic | Main learning points |
+|---|---|---|
+| `01_stack_array.c` | Array stack | LIFO, overflow, underflow, peek |
+| `02_circular_queue.c` | Circular queue | FIFO, wrap-around, full/empty distinction |
+| `03_singly_linked_list.c` | Singly linked list | Pointer-to-pointer deletion, allocation and freeing |
+| `04_doubly_linked_list.c` | Doubly linked list | Maintaining previous/next links during deletion |
+| `05_graph_bfs_dfs.c` | Graph traversal | Adjacency matrix, breadth-first and depth-first search |
+| `06_hash_table_linear_probing.c` | Hash table | Collision handling, linear probing, deletion tombstones |
+
+Compile and run an individual lesson from the repository root:
+
+```sh
+gcc -std=c11 -Wall -Wextra -Wpedantic -Werror -O2 DSA-In-C/Data_Structures/01_stack_array.c -o stack
+./stack
+```
+
+Repeat with each filename and a matching output name. The programs use
+`assert` checks for representative edge cases; keep assertions enabled when
+running these teaching examples.
