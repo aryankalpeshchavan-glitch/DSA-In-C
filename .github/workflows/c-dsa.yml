@@ -23,6 +23,7 @@ jobs:
           - DSA-In-C/Data_Structures/04_doubly_linked_list.c
           - DSA-In-C/Data_Structures/05_graph_bfs_dfs.c
           - DSA-In-C/Data_Structures/06_hash_table_linear_probing.c
+          - DSA-In-C/Data_Structures/07_binary_search_bounds.c
     steps:
       - uses: actions/checkout@v4
       - name: Compile with strict C11 warnings
