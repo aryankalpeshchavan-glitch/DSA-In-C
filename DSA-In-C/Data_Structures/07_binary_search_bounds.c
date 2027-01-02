@@ -70,9 +70,9 @@ int main(void) {
     past_last = upper_bound(values, n, target);
 
     if (first == past_last) {
-        printf("%d is not present. Insertion position: %zu\\n", target, first);
+        printf("%d is not present. Insertion position: %zu\n", target, first);
     } else {
-        printf("%d occurs at indexes %zu through %zu (%zu occurrences).\\n",
+        printf("%d occurs at indexes %zu through %zu (%zu occurrences).\n",
                target, first, past_last - 1, past_last - first);
     }
     puts("Binary-search boundary tests passed.");
