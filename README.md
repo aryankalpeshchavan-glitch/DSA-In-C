@@ -54,7 +54,7 @@ and reverse-sorted input. Binary search requires sorted data; the separate
 
 | Topic / example | File | What to practise |
 |---|---|---|
-| Linear vs binary search | `DSA-In-C/linear_binary_search.c` | Search preconditions, first matching index, comparison counts |
+| Linear vs binary search | `DSA-In-C/linear_binary_search.c` | Search preconditions, first matching index, comparison counts |\n| Binary-search boundaries | `DSA-In-C/Data_Structures/07_binary_search_bounds.c` | First/last duplicate, insertion position, empty input |
 | Linked-list examples | `DSA-In-C/Linked List.txt` and related C programs | Nodes, links, traversal, insertion and deletion |
 | Stack applications | `DSA-In-C/Stack(Format).cpp` | LIFO behavior and stack operations |
 | Queue and scheduling examples | `DSA-In-C/call_center.c`, `DSA-In-C/printer_jobs.c`, `DSA-In-C/bank_token.c` | FIFO behavior and real-world queue modelling |
@@ -112,7 +112,7 @@ checks:
 | `03_singly_linked_list.c` | Singly linked list | Pointer-to-pointer deletion, allocation and freeing |
 | `04_doubly_linked_list.c` | Doubly linked list | Maintaining previous/next links during deletion |
 | `05_graph_bfs_dfs.c` | Graph traversal | Adjacency matrix, breadth-first and depth-first search |
-| `06_hash_table_linear_probing.c` | Hash table | Collision handling, linear probing, deletion tombstones |
+| `06_hash_table_linear_probing.c` | Hash table | Collision handling, linear probing, deletion tombstones |\n| `07_binary_search_bounds.c` | Binary-search boundaries | Lower/upper bound, duplicate ranges, insertion positions |
 
 Compile and run an individual lesson from the repository root:
 
@@ -124,3 +124,4 @@ gcc -std=c11 -Wall -Wextra -Wpedantic -Werror -O2 DSA-In-C/Data_Structures/01_st
 Repeat with each filename and a matching output name. The programs use
 `assert` checks for representative edge cases; keep assertions enabled when
 running these teaching examples.
+\n\nThe binary-search boundary lesson demonstrates two related searches: `lower_bound` returns the first index with a value greater than or equal to the target, while `upper_bound` returns the first index with a value strictly greater than the target. Their half-open range `[lower_bound, upper_bound)` identifies every occurrence. Both require sorted input and use O(log n) time with O(1) extra space. The CI workflow compiles and runs this lesson with strict warnings.\n
